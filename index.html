@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorteio dos Imperadores · imperador-gamer</title>
+  <meta name="description" content="Sorteador oficial da comunidade dos Imperadores, do canal imperador-gamer no YouTube.">
+  <meta name="theme-color" content="#06080c">
+  <meta property="og:title" content="Sorteio dos Imperadores">
+  <meta property="og:description" content="Sorteador oficial da comunidade dos Imperadores 👑">
+  <link rel="icon" href="assets/avatar.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="assets/avatar.jpg">
+  <meta property="og:image" content="assets/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Saira+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe27a"/>
+        <stop offset=".5" stop-color="#ffab1f"/>
+        <stop offset="1" stop-color="#ff5a0a"/>
+      </linearGradient>
+      <symbol id="i-crown" viewBox="0 0 64 64">
+        <path fill="url(#gGold)" d="M7 21l13 11 12-19 12 19 13-11-5.5 28h-39z"/>
+        <rect fill="url(#gGold)" x="12" y="51" width="40" height="7" rx="2.5"/>
+        <circle fill="#1ea7ff" cx="32" cy="40" r="3.8"/>
+        <circle fill="url(#gGold)" cx="7" cy="20" r="4.2"/>
+        <circle fill="url(#gGold)" cx="32" cy="11" r="4.6"/>
+        <circle fill="url(#gGold)" cx="57" cy="20" r="4.2"/>
+      </symbol>
+      <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.7 3.1z"/></symbol>
+      <symbol id="i-history" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2"/></symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></symbol>
+      <symbol id="i-mute" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-at" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0zm0 0v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 9h11v11H9zM5 15H4V4h11v1"/></symbol>
+      <symbol id="i-wheel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></g><circle cx="12" cy="12" r="2.4" fill="currentColor"/></symbol>
+      <symbol id="i-skull" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 2a8 8 0 0 0-8 8c0 2.6 1.3 4.6 3 5.8V19a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-3.2c1.7-1.2 3-3.2 3-5.8a8 8 0 0 0-8-8zM10 20v2M14 20v2"/><circle cx="9" cy="11" r="1.7" fill="currentColor"/><circle cx="15" cy="11" r="1.7" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg-glow"></div>
+    <div class="bg-beams"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-scan"></div>
+    <div class="bg-noise"></div>
+  </div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Início">
+      <span class="brand-avatar"><img src="assets/avatar.jpg" alt="" width="44" height="44"></span>
+      <span class="brand-text">
+        <strong>IMPERADOR</strong>
+        <small>Sorteio dos Imperadores</small>
+      </span>
+    </a>
+    <nav class="top-actions">
+      <a class="btn-ghost btn-yt" href="https://www.youtube.com/@imperador-gamer007" target="_blank" rel="noopener">
+        <svg><use href="#i-yt"/></svg><span>Canal</span>
+      </a>
+      <button class="icon-btn" id="btnHistory" title="Histórico de sorteios" aria-label="Histórico de sorteios"><svg><use href="#i-history"/></svg></button>
+      <button class="icon-btn" id="btnSound" title="Som" aria-label="Ligar ou desligar som"><svg><use href="#i-sound"/></svg></button>
+      <button class="icon-btn" id="btnFullscreen" title="Tela cheia (F)" aria-label="Tela cheia"><svg><use href="#i-expand"/></svg></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ CONFIGURAÇÃO ============ -->
+    <section id="viewSetup" class="view is-active" aria-label="Configurar sorteio">
+      <div class="hero">
+        <div class="hero-avatar">
+          <span class="hero-ring"></span>
+          <img src="assets/avatar.jpg" alt="Foto do canal imperador-gamer" width="132" height="132">
+          <svg class="hero-crown"><use href="#i-crown"/></svg>
+        </div>
+        <span class="eyebrow"><span class="dot"></span>Comunidade dos Imperadores</span>
+        <h1><span class="h1-top">Hora do</span> <span class="accent-text">Sorteio</span></h1>
+        <p>Monta o lobby, define o prêmio e solta a partida. Só um sai com o loot.</p>
+      </div>
+
+      <div class="setup-grid">
+        <article class="panel panel-names">
+          <header class="panel-head">
+            <div class="panel-title"><span class="step">01</span><h2>Participantes</h2></div>
+            <div class="stats">
+              <span class="stat stat-main"><b id="statValid">0</b> na disputa</span>
+              <span class="stat stat-dim" id="statDupes" hidden></span>
+              <span class="stat stat-dim" id="statPrev" hidden></span>
+            </div>
+          </header>
+          <div class="textarea-wrap">
+            <textarea id="inputNames" spellcheck="false" autocomplete="off"
+              placeholder="Um participante por linha&#10;&#10;@joao_gamer&#10;@maria.ps5&#10;Pedro Imperador&#10;..."></textarea>
+          </div>
+          <div class="panel-tools">
+            <button class="btn-soft" id="btnExtract" title="Encontra todos os @ no texto colado">
+              <svg><use href="#i-at"/></svg>Extrair @ do texto
+            </button>
+            <button class="btn-soft btn-danger" id="btnClear"><svg><use href="#i-trash"/></svg>Limpar</button>
+          </div>
+          <p class="hint">
+            <b>Dica:</b> selecione e copie os comentários do vídeo (ou o chat da live), cole aqui e clique em
+            <b>Extrair @</b>: só os nomes de usuário ficam na lista.
+          </p>
+        </article>
+
+        <article class="panel panel-config">
+          <div class="field">
+            <div class="panel-title"><span class="step">02</span><h2>Prêmio</h2></div>
+            <input id="inputPrize" class="input" type="text" maxlength="60" placeholder="Ex.: Gift Card PSN R$ 50">
+            <div class="chip-row" role="radiogroup" aria-label="Plataforma" id="platforms">
+              <label class="chip-opt"><input type="radio" name="platform" value="PlayStation" checked><span>PlayStation</span></label>
+              <label class="chip-opt"><input type="radio" name="platform" value="Xbox"><span>Xbox</span></label>
+              <label class="chip-opt"><input type="radio" name="platform" value="Steam"><span>Steam</span></label>
+              <label class="chip-opt"><input type="radio" name="platform" value="PC"><span>PC</span></label>
+              <label class="chip-opt"><input type="radio" name="platform" value=""><span>Outro</span></label>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="panel-title"><span class="step">03</span><h2>Modo de sorteio</h2></div>
+            <div class="mode-grid" role="radiogroup" aria-label="Modo de sorteio">
+              <label class="mode-card">
+                <input type="radio" name="mode" value="wheel" checked>
+                <span class="mode-inner">
+                  <svg class="mode-icon"><use href="#i-wheel"/></svg>
+                  <strong>Roleta</strong>
+                  <small>A roda gira com tudo e trava no vencedor.</small>
+                </span>
+              </label>
+              <label class="mode-card">
+                <input type="radio" name="mode" value="royale">
+                <span class="mode-inner">
+                  <svg class="mode-icon"><use href="#i-skull"/></svg>
+                  <strong>Battle Royale</strong>
+                  <small>Todo mundo cai no mapa. Um a um vão sendo eliminados. O último vivo vence.</small>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field field-row">
+            <div>
+              <h3 class="label">Ganhadores</h3>
+              <small class="muted">Depois deles, dá pra sortear suplentes.</small>
+            </div>
+            <div class="stepper" aria-label="Quantidade de ganhadores">
+              <button type="button" id="winMinus" aria-label="Menos">−</button>
+              <output id="winCount">1</output>
+              <button type="button" id="winPlus" aria-label="Mais">+</button>
+            </div>
+          </div>
+
+          <div class="field toggles">
+            <label class="toggle">
+              <input type="checkbox" id="optDupes" checked>
+              <span class="toggle-ui"></span>
+              <span class="toggle-text"><b>Uma chance por pessoa</b><small>Nomes repetidos contam uma vez só</small></span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" id="optPrev">
+              <span class="toggle-ui"></span>
+              <span class="toggle-text"><b>Quem já ganhou fica de fora</b><small>Usa o histórico de sorteios deste navegador</small></span>
+            </label>
+          </div>
+
+          <button class="btn-gold btn-xl" id="btnStart">
+            <svg><use href="#i-crown"/></svg>
+            <span>Iniciar sorteio</span>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PALCO ============ -->
+    <section id="viewStage" class="view" aria-label="Palco do sorteio">
+      <div class="stage-top">
+        <button class="btn-ghost" id="btnBack"><svg><use href="#i-back"/></svg><span>Voltar</span></button>
+        <div class="prize-banner">
+          <span class="prize-label">Loot</span>
+          <strong id="stagePrize">Prêmio</strong>
+          <span class="platform-tag" id="stagePlatform"></span>
+        </div>
+        <div class="stage-count"><b id="stageCount">0</b><span>na disputa</span></div>
+      </div>
+
+      <div class="stage-body">
+        <div class="wheel-area" id="wheelArea">
+          <div class="readout" id="wheelReadout" aria-live="polite">&nbsp;</div>
+          <div class="wheel-wrap">
+            <div class="wheel-halo"></div>
+            <canvas id="wheel"></canvas>
+            <div class="wheel-pointer"></div>
+            <div class="wheel-hub"><img src="assets/avatar.jpg" alt=""></div>
+          </div>
+        </div>
+        <div class="royale-area" id="royaleArea" hidden>
+          <div class="royale-status" id="royaleStatus" aria-live="polite">Todos prontos para a batalha</div>
+          <div class="royale" id="royale"></div>
+        </div>
+      </div>
+
+      <div class="stage-bottom">
+        <div class="winners-strip" id="winnersStrip"></div>
+        <button class="btn-gold btn-xl btn-draw" id="btnDraw">
+          <span id="btnDrawLabel">Sortear</span><kbd>Espaço</kbd>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Feito para a comunidade dos Imperadores 👑 · <a href="https://www.youtube.com/@imperador-gamer007" target="_blank" rel="noopener">@imperador-gamer007</a>
+  </footer>
+
+  <!-- ============ VENCEDOR ============ -->
+  <div class="modal" id="modalWinner" role="dialog" aria-modal="true" aria-labelledby="winnerName" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="winner-card">
+      <div class="winner-rays" aria-hidden="true"></div>
+      <button class="icon-btn winner-close" id="btnCloseWinner" aria-label="Fechar" title="Fechar (Esc)"><svg><use href="#i-close"/></svg></button>
+      <svg class="winner-crown"><use href="#i-crown"/></svg>
+      <span class="winner-kicker" id="winnerKicker">Temos um vencedor</span>
+      <h2 class="winner-name" id="winnerName">Nome</h2>
+      <p class="winner-prize" id="winnerPrize"></p>
+      <p class="winner-meta" id="winnerMeta"></p>
+      <div class="winner-actions">
+        <button class="btn-gold" id="btnNext">Próximo ganhador</button>
+        <button class="btn-soft" id="btnCard"><svg><use href="#i-download"/></svg>Baixar card</button>
+        <button class="btn-soft" id="btnCopy"><svg><use href="#i-copy"/></svg>Copiar resultado</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HISTÓRICO ============ -->
+  <aside class="drawer" id="drawerHistory" aria-label="Histórico" hidden>
+    <div class="drawer-backdrop" data-close></div>
+    <div class="drawer-panel">
+      <header class="drawer-head">
+        <h2>Histórico</h2>
+        <button class="icon-btn" data-close aria-label="Fechar"><svg><use href="#i-close"/></svg></button>
+      </header>
+      <div class="drawer-body" id="historyList"></div>
+      <footer class="drawer-foot">
+        <button class="btn-soft btn-danger" id="btnClearHistory"><svg><use href="#i-trash"/></svg>Apagar histórico</button>
+      </footer>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/audio.js" defer></script>
+  <script src="js/confetti.js" defer></script>
+  <script src="js/wheel.js" defer></script>
+  <script src="js/royale.js" defer></script>
+  <script src="js/card.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
