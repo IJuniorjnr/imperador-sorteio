@@ -61,6 +61,10 @@ O vencedor é escolhido antes da animação começar: a roleta e o Battle Royale
 2. Em **Settings → Pages**, em *Source* escolha **Deploy from a branch**, branch `main`, pasta `/ (root)`.
 3. Em alguns minutos o site fica em `https://SEU-USUARIO.github.io/imperador-sorteio/`.
 
+### Ao publicar uma atualização
+Aumente o número de versão (`?v=2`, `?v=3`…) nos links de CSS e JS do `index.html`.
+Assim o navegador de quem já abriu o site baixa os arquivos novos, em vez de usar a cópia antiga do cache.
+
 ## Rodar no computador
 
 Abra o `index.html` direto no navegador, ou sirva a pasta:

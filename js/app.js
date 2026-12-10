@@ -399,7 +399,7 @@
     try {
       await slot.roll(n, {
         onStop: (i, last) => {
-          Imp.sound.reelStop(last);
+          Imp.sound.reelStop?.(last);
           if (last) clearInterval(ticker);
         },
       });
