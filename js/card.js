@@ -244,7 +244,7 @@
     const hasAt = info.name.startsWith("@");
     let body = info.name.replace(/^@/, "").toUpperCase();
     const maxW = S - 190;
-    let size = 160;
+    let size = info.isNumber ? 210 : 160;
     const atFont = () => `700 ${Math.round(size * 0.55)}px ${UI}`;
     const nameFont = () => `italic 900 ${size}px ${DISPLAY}`;
     const measure = () => {
@@ -260,7 +260,7 @@
     while (body.length > 1 && measure() > maxW) body = body.slice(0, -2) + "…";
     const total = measure();
     let x = cx - total / 2;
-    const baseY = 650;
+    const baseY = info.isNumber ? 678 : 650;
     c.save();
     c.textAlign = "left";
     c.shadowColor = "rgba(255,107,26,0.7)";

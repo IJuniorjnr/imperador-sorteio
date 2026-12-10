@@ -276,6 +276,15 @@
       riser = null;
     },
 
+    // Rolo do caça-níquel travando (o último bate mais forte)
+    reelStop(last = false) {
+      if (!ensure()) return;
+      const t = ctx.currentTime;
+      kick(t, { from: last ? 150 : 120, to: 45, vol: last ? 0.9 : 0.6, dur: 0.25, wet: 0.12 });
+      crack(t, { type: "bandpass", from: 2600, to: 1800, vol: 0.4, dur: 0.07, q: 2, wet: 0.1 });
+      bell(last ? N(19) : N(12), t + 0.01, 0.05, 0.4, 0.25);
+    },
+
     // Início do Battle Royale: queda no mapa
     drop() {
       if (!ensure()) return;

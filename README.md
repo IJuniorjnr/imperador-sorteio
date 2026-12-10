@@ -12,6 +12,10 @@ Para trocar a foto do canal, substitua `assets/avatar.jpg` (imagem quadrada, de 
 
 ## Como usar
 
+No topo, escolha **o que vai sortear**: **Nomes** ou **Números**.
+
+### Sorteio de nomes
+
 1. **Participantes**: cole a lista, um nome por linha.
    - Se copiar direto os comentários do vídeo ou o chat da live, clique em **Extrair @**:
      a lista fica só com os nomes de usuário (`@fulano`), sem repetidos.
@@ -25,6 +29,14 @@ Para trocar a foto do canal, substitua `assets/avatar.jpg` (imagem quadrada, de 
 6. Na tela do vencedor:
    - **Baixar card**: imagem 1080×1080 pronta para postar na aba Comunidade.
    - **Copiar resultado**: texto pronto para colar no chat ou na descrição.
+
+### Sorteio de números
+
+1. Escolha a faixa (**De** / **Até**) ou use um atalho: 1–10, 1–50, 1–100, 1–500, 1–1000.
+   Vai de 0 até 999.999.
+2. Escreva o prêmio, escolha quantos números sortear e clique em **Iniciar sorteio**.
+3. Os rolos do caça-níquel giram e travam um dígito por vez.
+   Na mesma rodada, um número que já saiu **não se repete**.
 
 ### Atalhos
 | Tecla | Ação |
@@ -69,6 +81,7 @@ js/audio.js       efeitos sonoros (Web Audio, sem arquivos)
 js/confetti.js    confete
 js/wheel.js       Roleta
 js/royale.js      Battle Royale
+js/slot.js        caça-níquel do sorteio de números
 js/card.js        card PNG do vencedor
 js/app.js         fluxo do app
 assets/avatar.jpg foto do canal (topo, roleta, card e ícone da aba)
